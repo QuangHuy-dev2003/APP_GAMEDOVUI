@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="splashTitleColor">#FFEB3B</color>
+
+    <!-- Nền tối để nổi bật gradient xanh-tím làm accent -->
+    <color name="bg_start">#0B1020</color>
+    <color name="bg_end">#1B0C2D</color>
+
+    <!-- Accent giữ nguyên mood của m -->
+    <color name="accent_start">#2196F3</color>
+    <color name="accent_end">#9C27B0</color>
+
+    <!-- Trạng thái -->
+    <color name="txt_primary">#F8FAFC</color>
+    <color name="txt_secondary">#CBD5E1</color>
+    <color name="neutral_card">#1F2937</color>
+    <color name="neutral_stroke">#334155</color>
+    <color name="correct_bg">#16A34A</color>
+    <color name="wrong_bg">#EF4444</color>
+    <color name="ripple_dark">#22FFFFFF</color>
+    
+    <!-- Toast colors -->
+    <color name="success">#1E8E3E</color>
+    <color name="warning_color">#BF7F00</color>
+    
+    <!-- Primary color for buttons -->
+    <color name="primary">#2196F3</color>
+    
+    <!-- Dialog colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="warning_text">#DC2626</color>
+    <color name="card_warning_bg">#FEF2F2</color>
+</resources>

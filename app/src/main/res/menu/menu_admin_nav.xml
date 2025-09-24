@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="Dashboard" />
+
+        <item
+            android:id="@+id/nav_manage_categories"
+            android:icon="@drawable/ic_category"
+            android:title="Quản Lý Danh Mục" />
+
+        <item
+            android:id="@+id/nav_manage_questions"
+            android:icon="@drawable/ic_question"
+            android:title="Quản Lý Câu Hỏi" />
+
+        <item
+            android:id="@+id/nav_statistics"
+            android:icon="@drawable/ic_statistics"
+            android:title="Thống Kê" />
+
+    </group>
+
+    <item android:title="Hệ thống">
+        <menu>
+            <item
+                android:id="@+id/nav_user_management"
+                android:icon="@drawable/ic_users"
+                android:title="Quản lý người dùng" />
+
+            <item
+                android:id="@+id/nav_system_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="Cài đặt hệ thống" />
+        </menu>
+    </item>
+
+    <item android:title="Tài khoản">
+        <menu>
+            <item
+                android:id="@+id/nav_profile"
+                android:icon="@drawable/ic_profile"
+                android:title="Về trang người dùng" />
+
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Đăng xuất" />
+        </menu>
+    </item>
+
+</menu>
